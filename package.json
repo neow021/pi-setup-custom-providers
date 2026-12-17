@@ -1,0 +1,47 @@
+{
+  "name": "pi-setup-custom-providers",
+  "version": "1.1.0",
+  "description": "Interactive wizard to manage custom LLM providers and models for pi coding agent, with startup & refreshModels auto-discovery",
+  "author": "David Yusaku",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/neow021/pi-setup-custom-providers.git"
+  },
+  "homepage": "https://github.com/neow021/pi-setup-custom-providers#readme",
+  "bugs": {
+    "url": "https://github.com/neow021/pi-setup-custom-providers/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "providers",
+    "models",
+    "ollama",
+    "openrouter",
+    "llama-cpp",
+    "enowx"
+  ],
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  }
+}
